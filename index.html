@@ -77,14 +77,6 @@
       <h2 class="serif section-heading">My Designs</h2>
       <div class="card-grid three">
         <article class="project-card">
-          <a href="#" class="card-link no-nav">
-            <div class="card-media">
-              <img src="./assets/other-ceonandi.png" alt="Poster for portfolio website" />
-            </div>
-            <p class="card-caption">Poster for my Portfolio Website.</p>
-          </a>
-        </article>
-        <article class="project-card">
           <a href="#" class="card-link" data-project="nurva">
             <div class="card-media">
               <img src="./assets/art-nurva.png" alt="Nurva poster" />
@@ -150,7 +142,7 @@
         </article>
         <article class="project-card">
           <a href="#" class="card-link" data-project="jordan">
-            <div class="card-media">
+            <div class="card-media jordan-card">
               <img src="./assets/jordan-poster.png" alt="Michael Jordan poster" />
             </div>
             <p class="card-caption">Poster for Michael Jordan.</p>
@@ -193,6 +185,7 @@
   <div class="modal-backdrop" id="projectModal" aria-hidden="true">
     <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <img class="modal-img" id="modalImg" src="" alt="" />
       <h2 class="serif modal-title" id="modalTitle">Project</h2>
       <p class="modal-desc" id="modalDesc"></p>
       <a class="modal-link" id="modalLink" href="#" target="_blank" rel="noopener noreferrer" hidden>View on GitHub ↳</a>
@@ -206,32 +199,38 @@
       nurva: {
         title: "Nurva",
         desc: "Open source expense tracker with implemented AI functions. Local-first Android finance app built with Kotlin and Jetpack Compose.",
-        link: "https://github.com/ceonandi/Nurva"
+        link: "https://github.com/ceonandi/Nurva",
+        img: "./assets/art-nurva.png"
       },
       dexdeck: {
         title: "DexDeck",
         desc: "Local PhoneBox-style desk control panel for standalone Samsung DeX. Host on the tablet, client on a phone — WebSocket control over local Wi-Fi.",
-        link: "https://github.com/ceonandi/DexDeck"
+        link: "https://github.com/ceonandi/DexDeck",
+        img: "./assets/art-dexdeck.png"
       },
       dexplus: {
         title: "DexPlus",
         desc: "Experimental enhancements for Classic DeX. Expanding desktop-style tools and window management on older One UI devices.",
-        link: null
+        link: null,
+        img: "./assets/art-dexplus.png"
       },
       agniteo: {
         title: "Agniteo",
         desc: "Just a wild idea. Helps firefighters by locating dangerous signs of fire in a car.",
-        link: null
+        link: null,
+        img: "./assets/project-agniteo.png"
       },
       stralarp: {
         title: "Stralarp",
         desc: "GPS route simulator and .gpx creator/editor for Android. Snap-to-road, elevation, and full GPX import/export.",
-        link: "https://github.com/ceonandi/Stralarp"
+        link: "https://github.com/ceonandi/Stralarp",
+        img: "./assets/project-stralarp.png"
       },
       jordan: {
         title: "Michael Jordan",
         desc: "Tribute poster. Born 1963. 6× NBA Champion. The Greatest.",
-        link: null
+        link: null,
+        img: "./assets/jordan-poster.png"
       }
     };
 
@@ -240,12 +239,16 @@
     const modalDesc = document.getElementById("modalDesc");
     const modalClose = document.getElementById("modalClose");
     const modalLink = document.getElementById("modalLink");
+    const modalImg = document.getElementById("modalImg");
 
     function openModal(key) {
       const p = PROJECTS[key];
       if (!p) return;
       modalTitle.textContent = p.title;
       modalDesc.textContent = p.desc;
+      modalImg.src = p.img || "";
+      modalImg.alt = p.title;
+      modalImg.style.display = p.img ? "block" : "none";
       if (p.link) {
         modalLink.href = p.link;
         modalLink.style.display = "inline-block";

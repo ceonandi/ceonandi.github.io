@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nandi — Design Portfolio</title>
   <meta name="description" content="Nandor Torok — 14-year-old graphic designer and developer from Hungary. Portfolio of posters, logos, and digital projects." />
+  <link rel="canonical" href="https://ceonandi.github.io/" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <meta property="og:title" content="Nandi — Design Portfolio" />
   <meta property="og:description" content="Nandor Torok — Graphic design & web development portfolio." />
@@ -40,8 +41,9 @@
         <div class="about-text">
           <h2 class="serif section-heading">Who is Nandi?</h2>
           <p class="body">
-            I'm a 14 year old Developer & Graphic Designer from Hungary. I'm the type of person who wants everything perfect. But I actually act, so things are as they're meant to be.
+            I'm a 14-year-old developer and graphic designer from Hungary. I care about making things look and work exactly right.
           </p>
+          <a href="./aboutme/" class="arrow-link" style="margin-top: 1.2rem;">Learn more</a>
           <hr class="short-line" />
           <div class="tools">
             <div class="arrow-label">Tools I use</div>
@@ -243,9 +245,12 @@
       modalDesc.textContent = p.desc;
       if (p.link) {
         modalLink.href = p.link;
+        modalLink.style.display = "inline-block";
         modalLink.hidden = false;
       } else {
+        modalLink.style.display = "none";
         modalLink.hidden = true;
+        modalLink.removeAttribute("href");
       }
       modal.classList.add("is-open");
       modal.setAttribute("aria-hidden", "false");

@@ -1,0 +1,19 @@
+/* Keep the existing, full editorial design unchanged, then apply the corrected layout rules. */
+@import url("https://raw.githubusercontent.com/ceonandi/ceonandi.github.io/4229ab16a46bddbc0f02be856f8c1368085391fa/style.css");
+
+/* Center the experience photograph on mobile. */
+@media (max-width: 600px) {
+  .exp-img-wrap { grid-column: 1 / -1; width: 82%; justify-self: center; }
+  .skills-img-wrap { width: 82%; justify-self: center; margin: 0 auto; }
+  .art-card-right { grid-column: 1 / -1; width: 62%; justify-self: center; text-align: center; }
+  .contact-links { gap: 18px; margin-top: 48px; font-size: clamp(15px, 4.4vw, 22px); }
+  .contact-links a:last-child { white-space: nowrap; letter-spacing: -.045em; }
+  .statement-canvas { isolation: isolate; }
+  .statement-text { position: relative; z-index: 2; }
+}
+
+/* Keep the cover photograph centered and prevent image overflow. */
+.hero { overflow: hidden; }
+.hero-visual { width: 100%; margin-inline: auto; }
+.hero-img { left: 50%; right: auto; transform: translateX(-50%) rotate(-3.5deg); }
+.contact-left { min-width: 0; }

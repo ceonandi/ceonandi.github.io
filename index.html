@@ -3,222 +3,218 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nandor Torok — Portfolio</title>
+  <title>Nandi — Design Portfolio</title>
+  <meta name="description" content="Nandor Torok — Graphic design & web development portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-  <!-- HERO (01) -->
-  <header class="hero">
-    <h1 class="hero-name serif">Nandor Torok</h1>
-    <div class="hero-visual">
-      <img src="assets/hero-chimp.jpg" alt="Thinking chimpanzee" class="hero-img" />
-      <h2 class="hero-title">PORTFOLIO</h2>
-    </div>
-    <p class="hero-role">Developer</p>
-  </header>
-
-  <main>
-    <!-- 02: A LITTLE ABOUT ME -->
-    <section class="section about-section" id="about">
-      <div class="about-top">
-        <div class="section-header">
-          <span class="section-num">02</span>
-          <h2 class="section-title">A LITTLE<br>ABOUT ME</h2>
-        </div>
-        <div class="about-thinker-wrap">
-          <img src="assets/about-thinker.jpg" alt="The Thinker statue" class="grayscale-img" />
+  <div class="page">
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Design · Development</p>
+        <h1 class="serif hero-title">Welcome to My<br />Design Portfolio</h1>
+        <p class="hero-sub">Nandor Torok — also known as Nandi</p>
+        <div class="hero-actions">
+          <a href="./contact/" class="btn btn-outline">Work with me today</a>
+          <a href="#designs" class="btn btn-ghost">View my work <span class="arrow">↳</span></a>
         </div>
       </div>
+      <div class="hero-visual">
+        <div class="oval-mask tilt-left">
+          <img src="./assets/contact-statue.jpg" alt="Classical marble sculpture" />
+        </div>
+      </div>
+    </header>
 
-      <div class="about-bottom">
-        <p class="about-bio">
-          I'm a developer currently based in Hungary. I enjoy making useful products for everyday use. I'm the type of person who wants everything to be perfect. But I actually act so things are how they're meant to be.
-        </p>
-        <div class="about-island-wrap">
-          <img src="assets/about-island.jpg" alt="Minimalist dark rock island" class="grayscale-img" />
+    <hr class="divider" />
+
+    <!-- WHO IS NANDI -->
+    <section class="section about" id="about">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="oval-mask tilt-right">
+            <img src="./assets/skills-statue.jpg" alt="Classical portrait sculpture" />
+          </div>
+        </div>
+        <div class="about-text">
+          <h2 class="serif section-heading">Who is Nandi?</h2>
+          <p class="body">
+            I'm a designer and developer based in Hungary. I care about clarity, restraint, and work that feels intentional. Whether it's a logo system, a poster series, or a small product interface, I try to remove everything that isn't necessary.
+          </p>
+          <p class="body muted">
+            Currently building tools and visual systems under the name <strong>ceonandi</strong>.
+          </p>
+          <div class="link-row">
+            <a href="https://github.com/ceonandi" target="_blank" rel="noopener noreferrer">github.com/ceonandi <span class="arrow">↳</span></a>
+            <a href="mailto:toroknandor0205@gmail.com">toroknandor0205@gmail.com <span class="arrow">↳</span></a>
+            <a href="https://www.tiktok.com/@ceonandi" target="_blank" rel="noopener noreferrer">@ceonandi <span class="arrow">↳</span></a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 03: WORK EXPERIENCE -->
-    <section class="section exp-section" id="experience">
+    <hr class="divider" />
+
+    <!-- MY BACKGROUND -->
+    <section class="section background" id="background">
       <div class="section-header">
-        <span class="section-num">03</span>
-        <h2 class="section-title">WORK<br>EXPERIENCE</h2>
+        <h2 class="serif section-heading">My Background</h2>
+        <p class="section-lead muted">A short path so far.</p>
       </div>
-
-      <div class="exp-grid">
-        <div class="exp-img-wrap">
-          <img src="assets/exp-lions.jpg" alt="Vintage lion photo" class="grayscale-img" />
+      <div class="bg-grid">
+        <div class="bg-item">
+          <span class="bg-label">Focus</span>
+          <p class="body">Graphic design, brand systems, and front-end development. I move between visual and functional work.</p>
         </div>
-
-        <div class="exp-col">
-          <h3 class="serif sub-heading">Agency Work</h3>
-          <p class="exp-item">NOT YET</p>
+        <div class="bg-item">
+          <span class="bg-label">Approach</span>
+          <p class="body">Start with the constraint. Reduce until the idea is clear. Prefer quiet type and strong composition over decoration.</p>
         </div>
-
-        <div class="exp-col">
-          <h3 class="serif sub-heading">Freelance Work</h3>
-          <p class="exp-item">PART TIME DEVELOPER<br>(2025-PRESENT)</p>
-          <p class="exp-item">PART TIME ILLUSTRATOR AND DESIGNER<br>(2026-PRESENT)</p>
+        <div class="bg-item">
+          <span class="bg-label">Now</span>
+          <p class="body">Building open-source tools and personal projects while taking on selected design &amp; web commissions.</p>
         </div>
       </div>
     </section>
 
-    <!-- 04: SKILLS & EXPERTISE -->
-    <section class="section skills-section" id="skills">
-      <div class="skills-top">
-        <div class="section-header">
-          <span class="section-num">04</span>
-          <h2 class="section-title">SKILLS &amp;<br>EXPERTISE</h2>
-        </div>
-        <div class="skills-img-wrap">
-          <img src="assets/skills-statue.jpg" alt="Classical statue portrait" class="grayscale-img" />
-        </div>
-      </div>
+    <hr class="divider" />
 
-      <div class="skills-grid">
-        <div class="skills-col">
-          <h3 class="serif sub-heading">Graphic Design</h3>
-          <ul class="skills-list">
-            <li>- Logo Design</li>
-            <li>- Brand Identity</li>
-            <li>- Poster Design</li>
-            <li>- Environmental Design</li>
-            <li>- User Interface Design</li>
-          </ul>
+    <!-- QUOTE -->
+    <section class="section quote-section">
+      <div class="quote-grid">
+        <div class="quote-visual">
+          <div class="oval-mask tilt-left sm">
+            <img src="./assets/about-thinker.jpg" alt="The Thinker" />
+          </div>
         </div>
-
-        <div class="skills-col">
-          <h3 class="serif sub-heading">Development</h3>
-          <ul class="skills-list">
-            <li>- Websites</li>
-            <li>- Mobile apps</li>
-          </ul>
-        </div>
+        <blockquote class="quote">
+          <p class="serif quote-text">
+            “A designer knows he has achieved perfection not when there is nothing left to add, but when there is nothing left to take away.”
+          </p>
+          <cite class="muted">— Antoine de Saint-Exupéry</cite>
+        </blockquote>
       </div>
     </section>
 
-    <!-- 05: STATEMENT BANNER -->
-    <section class="section statement-section">
-      <span class="section-num">05</span>
-      <div class="statement-canvas">
-        <img src="assets/create-sisyphus.jpg" alt="Sisyphus sketch" class="sisyphus-img" />
-        <h2 class="statement-text">
-          <span class="line-one">I WAS <em class="serif">CREATED</em></span>
-          <span class="line-two">TO CREATE</span>
-        </h2>
-        <img src="assets/create-warrior.jpg" alt="Warrior sculpture" class="warrior-img grayscale-img" />
-      </div>
-    </section>
+    <hr class="divider" />
 
-    <!-- 06: MY ART -->
-    <section class="section art-section" id="art">
+    <!-- MY DESIGNS -->
+    <section class="section designs" id="designs">
       <div class="section-header">
-        <span class="section-num">06</span>
-        <h2 class="section-title">MY ART</h2>
+        <h2 class="serif section-heading">My Designs</h2>
+        <p class="section-lead muted">Selected posters and marks.</p>
       </div>
-
-      <div class="art-grid">
-        <!-- Item 1: DexPlus -->
-        <article class="art-card art-card-left">
-          <div class="art-media">
-            <img src="assets/art-dexplus.png" alt="DexPlus Poster" />
-          </div>
-          <h3 class="serif art-title">DexPlus Poster</h3>
-          <p class="art-caption">
-            CREATED FOR ONE OF MY DEVELOPER PROJECTS -
-            <button type="button" class="project-trigger" data-project="dexplus">DEXPLUS</button>
-          </p>
+      <div class="card-grid three">
+        <article class="project-card">
+          <a href="./work/portfolio/" class="card-link">
+            <div class="card-media">
+              <img src="./assets/other-ceonandi.png" alt="Poster for portfolio website" />
+            </div>
+            <h3 class="serif card-title">Portfolio Poster</h3>
+            <p class="card-caption">Poster for my Portfolio Website. <span class="arrow">↳</span></p>
+          </a>
         </article>
-
-        <!-- Item 2: Nurva -->
-        <article class="art-card art-card-center">
-          <div class="art-media">
-            <img src="assets/art-nurva.png" alt="Nurva Poster" />
-          </div>
-          <h3 class="serif art-title">Nurva Poster</h3>
-          <p class="art-caption">
-            FOR ONE OF MY DEVELOPER PROJECTS -
-            <button type="button" class="project-trigger" data-project="nurva">NURVA</button>
-          </p>
+        <article class="project-card">
+          <a href="./work/nurva/" class="card-link">
+            <div class="card-media">
+              <img src="./assets/art-nurva.png" alt="Nurva poster" />
+            </div>
+            <h3 class="serif card-title">Nurva</h3>
+            <p class="card-caption">Poster for Nurva, one of my projects. <span class="arrow">↳</span></p>
+          </a>
         </article>
-
-        <!-- Item 3: DexDeck -->
-        <article class="art-card art-card-right">
-          <div class="art-media">
-            <img src="assets/art-dexdeck.png" alt="DexDeck Logo" />
-          </div>
-          <h3 class="serif art-title">DexDeck Logo</h3>
-          <p class="art-caption">
-            LOGO FOR MY BIGGEST DEVELOPER PROJECT YET -
-            <button type="button" class="project-trigger" data-project="dexdeck">DEXDECK</button>
-          </p>
+        <article class="project-card">
+          <a href="./work/dexdeck/" class="card-link">
+            <div class="card-media">
+              <img src="./assets/art-dexdeck.png" alt="DexDeck logo" />
+            </div>
+            <h3 class="serif card-title">DexDeck</h3>
+            <p class="card-caption">Logo for DexDeck, my biggest project yet. <span class="arrow">↳</span></p>
+          </a>
         </article>
       </div>
     </section>
 
-    <!-- 07: OTHER PROJECTS -->
-    <section class="section other-section" id="other">
-      <div class="other-top">
-        <div class="section-header">
-          <span class="section-num">07</span>
-          <h2 class="section-title">OTHER<br>PROJECTS</h2>
-        </div>
-        <p class="other-note">
-          A SAMPLE OF POSTERS AND CARDS CONCEPTUALIZED, DESIGNED, AND CREATED BY ME
-        </p>
+    <hr class="divider" />
+
+    <!-- MORE OF MY WORK -->
+    <section class="section more-work" id="work">
+      <div class="section-header">
+        <h2 class="serif section-heading">More of My Work</h2>
+        <p class="section-lead muted">Further explorations and concepts.</p>
       </div>
-
-      <div class="other-grid">
-        <div class="other-item other-item-center">
-          <img src="assets/other-ceonandi.png" alt="ceonandi portfolio poster" />
-          <p class="art-caption">POSTER FOR MY PORTFOLIO WEBSITE</p>
-        </div>
-
-        <div class="other-item other-item-right">
-          <img src="assets/other-scribble.png" alt="The scribble that started it all" />
-          <p class="art-caption">THE SCRIBBLE THAT STARTED IT ALL</p>
-        </div>
+      <div class="card-grid four">
+        <article class="project-card">
+          <a href="./work/dexplus/" class="card-link">
+            <div class="card-media">
+              <img src="./assets/art-dexplus.png" alt="DexPlus poster" />
+            </div>
+            <h3 class="serif card-title">DexPlus</h3>
+            <p class="card-caption">Poster for DexPlus, one of my Projects. <span class="arrow">↳</span></p>
+          </a>
+        </article>
+        <article class="project-card">
+          <a href="./work/agniteo/" class="card-link">
+            <div class="card-media">
+              <img src="./assets/project-agniteo.png" alt="Agniteo poster" />
+            </div>
+            <h3 class="serif card-title">Agniteo</h3>
+            <p class="card-caption">Poster for a future idea of mine. <span class="arrow">↳</span></p>
+          </a>
+        </article>
+        <article class="project-card">
+          <a href="./work/stralarp/" class="card-link">
+            <div class="card-media">
+              <img src="./assets/project-stralarp.png" alt="Stralarp poster" />
+            </div>
+            <h3 class="serif card-title">Stralarp</h3>
+            <p class="card-caption">Poster for Stralarp, Available on my Github. <span class="arrow">↳</span></p>
+          </a>
+        </article>
+        <article class="project-card">
+          <a href="./work/github-banner/" class="card-link">
+            <div class="card-media">
+              <img src="./assets/project-github-banner.png" alt="Second website poster" />
+            </div>
+            <h3 class="serif card-title">Website Banner</h3>
+            <p class="card-caption">Second Poster for my website. <span class="arrow">↳</span></p>
+          </a>
+        </article>
       </div>
     </section>
 
-    <!-- 08: WORK WITH ME -->
-    <section class="section contact-section" id="contact">
-      <div class="contact-left">
-        <div class="section-header">
-          <span class="section-num">08</span>
-          <h2 class="section-title">WORK<br>WITH ME</h2>
-        </div>
+    <hr class="divider" />
 
-        <div class="contact-links serif">
-          <a href="https://www.tiktok.com/@ceonandi" target="_blank" rel="noopener noreferrer">TikTok: @ceonandi</a>
+    <!-- REACH OUT -->
+    <section class="section cta" id="contact-cta">
+      <div class="cta-inner">
+        <h2 class="serif section-heading">Reach Out to Me</h2>
+        <p class="body muted cta-lead">Have a project in mind? Let's talk about it.</p>
+        <div class="cta-actions">
+          <a href="./contact/" class="btn btn-outline">Let's collaborate</a>
+          <a href="mailto:toroknandor0205@gmail.com" class="btn btn-ghost">Email me <span class="arrow">↳</span></a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/ceonandi" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span class="dot">·</span>
+          <a href="https://www.tiktok.com/@ceonandi" target="_blank" rel="noopener noreferrer">@ceonandi</a>
+          <span class="dot">·</span>
           <a href="mailto:toroknandor0205@gmail.com">toroknandor0205@gmail.com</a>
-          <a href="https://github.com/ceonandi" target="_blank" rel="noopener noreferrer">github.com/ceonandi</a>
         </div>
       </div>
-
-      <div class="contact-right">
-        <img src="assets/contact-statue.jpg" alt="Marble statue resting chin on fist" class="contact-statue grayscale-img" />
-      </div>
     </section>
-  </main>
 
-  <!-- PROJECT DETAIL MODAL -->
-  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
-    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-header">
-        <span class="modal-tag" id="modalTag">PROJECT</span>
-        <button type="button" class="modal-close" id="modalClose">CLOSE [ESC]</button>
-      </div>
-      <h2 class="serif modal-title" id="modalTitle">Project Title</h2>
-      <p class="modal-subtitle" id="modalSubtitle">Subtitle</p>
-      <div class="modal-body" id="modalBody"></div>
-      <div class="modal-footer" id="modalFooter"></div>
-    </div>
+    <footer class="site-footer">
+      <p class="muted">© <span id="year"></span> Nandor Torok · ceonandi</p>
+    </footer>
   </div>
 
-  <script src="script.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>

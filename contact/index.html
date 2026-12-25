@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Nandi</title>
+  <meta name="description" content="Get in touch with Nandor Torok for design and development projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="page contact-page">
+    <a href="../" class="back-link">← Back to Portfolio</a>
+
+    <div class="contact-layout">
+      <div class="contact-visual">
+        <div class="oval-mask tilt-left contact-oval">
+          <img src="../assets/contact-statue.jpg" alt="Classical marble sculpture" />
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <h1 class="serif section-heading">Reach Out to Me</h1>
+        <p class="body muted form-intro">Tell me a little about what you're working on.</p>
+
+        <form
+          class="contact-form"
+          action="https://formspree.io/f/YOUR_FORM_ID"
+          method="POST"
+        >
+          <div class="field">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name" />
+          </div>
+
+          <div class="field">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" />
+          </div>
+
+          <div class="field">
+            <span class="field-label">Project Type</span>
+            <div class="pill-group" role="group" aria-label="Project type">
+              <label class="pill">
+                <input type="radio" name="project_type" value="Graphic Design" />
+                <span>Graphic Design</span>
+              </label>
+              <label class="pill">
+                <input type="radio" name="project_type" value="Web Dev" />
+                <span>Web Dev</span>
+              </label>
+              <label class="pill">
+                <input type="radio" name="project_type" value="Both" checked />
+                <span>Both</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="details">Project Details</label>
+            <textarea id="details" name="message" rows="5" required placeholder="A short note about the project, timeline, or goals…"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-outline submit-btn">Send message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -69,7 +69,7 @@
       <h2 class="serif section-heading">My Designs</h2>
       <div class="card-grid three">
         <article class="project-card">
-          <a href="./work/portfolio/" class="card-link">
+          <a href="#" class="card-link no-nav">
             <div class="card-media">
               <img src="./assets/other-ceonandi.png" alt="Poster for portfolio website" />
             </div>
@@ -141,7 +141,7 @@
           </a>
         </article>
         <article class="project-card">
-          <a href="./work/github-banner/" class="card-link">
+          <a href="#" class="card-link no-nav">
             <div class="card-media">
               <img src="./assets/project-github-banner.png" alt="Second website poster" />
             </div>
@@ -253,6 +253,10 @@
         e.preventDefault();
         openModal(el.dataset.project);
       });
+    });
+
+    document.querySelectorAll(".no-nav").forEach((el) => {
+      el.addEventListener("click", (e) => e.preventDefault());
     });
 
     modalClose.addEventListener("click", closeModal);

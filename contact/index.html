@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact — Nandi</title>
   <meta name="description" content="Get in touch with Nandor Torok for design and development projects." />
+  <link rel="canonical" href="https://ceonandi.github.io/contact/" />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <meta property="og:title" content="Contact — Nandi" />
   <meta property="og:description" content="Get in touch with Nandor Torok for design and development projects." />
@@ -33,10 +34,10 @@
 
         <form
           class="contact-form"
+          id="contactForm"
           action="https://formspree.io/f/xjyrjyen"
           method="POST"
         >
-          <input type="hidden" name="_next" value="https://ceonandi.github.io/contact/thanks/" />
           <div class="field">
             <label for="name">Your Name</label>
             <input type="text" id="name" name="name" required autocomplete="name" />
@@ -75,5 +76,37 @@
       </div>
     </div>
   </div>
+
+  <script>
+    const form = document.getElementById("contactForm");
+    if (form) {
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const btn = form.querySelector("button[type=submit]");
+        const original = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = "Sending…";
+        try {
+          const data = new FormData(form);
+          const res = await fetch(form.action, {
+            method: "POST",
+            body: data,
+            headers: { "Accept": "application/json" }
+          });
+          if (res.ok) {
+            window.location.href = "/contact/thanks/";
+          } else {
+            alert("Something went wrong. Please try again.");
+            btn.disabled = false;
+            btn.textContent = original;
+          }
+        } catch (err) {
+          alert("Network error. Please try again.");
+          btn.disabled = false;
+          btn.textContent = original;
+        }
+      });
+    }
+  </script>
 </body>
 </html>
